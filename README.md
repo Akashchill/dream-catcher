@@ -1,6 +1,6 @@
 # Dream Journal App
 
-A full-stack web application that allows users to record their dreams and receive AI-powered interpretations using Groq.
+A full-stack web application that allows users to record their dreams and receive AI-powered interpretations using Groq and chatgpt.
 
 ## Features
 
